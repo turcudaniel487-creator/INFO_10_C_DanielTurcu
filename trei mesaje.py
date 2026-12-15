@@ -1,0 +1,1 @@
+print('Start', "Lucrez", 'Gata', sep='/') #comentariu
